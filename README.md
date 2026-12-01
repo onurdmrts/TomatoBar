@@ -1,68 +1,66 @@
-<div align="center">
-  <img src="assets/tomatobar-hero.png" alt="TomatoBar — Focus, with character." width="100%" />
-  <br /><br />
-  <p>A little more life in your focus time.</p>
-  <p>A native macOS Pomodoro timer with an interactive pixel-art companion.<br />Made for the Touch Bar. At home on your desktop.</p>
-  <p>
-    <img src="https://img.shields.io/badge/macOS-native-303030?style=flat-square&logo=apple&logoColor=white" alt="macOS" />
-    <img src="https://img.shields.io/badge/Objective--C-AppKit-303030?style=flat-square" alt="Objective-C / AppKit" />
-    <img src="https://img.shields.io/badge/release-1.5.0-E35D50?style=flat-square" alt="Version 1.5.0" />
-  </p>
-  <p><a href="https://github.com/onurdmrts/TomatoBar/releases"><img src="https://img.shields.io/badge/Download_for_macOS-E35D50?style=for-the-badge&logo=apple&logoColor=white" alt="Download for macOS" /></a></p>
-  <p><a href="assets/TomatoBar_Launch_Film.mp4">Watch the launch film</a> · <a href="#installation">Installation</a></p>
-  <br />
-  <img src="assets/tomatobar-preview.gif" alt="Animated preview of the TomatoBar focus timer" width="94%" />
-  <p><sub>25 minutes of focus. A companion by your side.</sub></p>
-</div>
+<p align="center">
+  <img src="assets/icon.png" width="99" height="99" alt="TomatoBar icon: a pixel-art tomato on a dark rounded square">
+</p>
 
-## Two ways to focus.
+<h3 align="center">TomatoBar</h3>
 
-Same timer. Same tomato. Your choice.
+<p align="center">A little company while you work.</p>
 
-<table>
-  <tr>
-    <td width="50%" valign="top"><img src="assets/tomatobar-touchbar.jpg" alt="Touch Bar product illustration" width="100%" /><h3>Touch Bar</h3><p>A tiny companion right beneath your fingertips.</p></td>
-    <td width="50%" valign="top"><img src="assets/tomatobar-desktop.jpg" alt="Desktop panel product illustration" width="100%" /><h3>Screen Mode</h3><p>A floating panel for Macs with or without a Touch Bar.</p></td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/onurdmrts/TomatoBar/releases/latest/download/TomatoBar.dmg"><b>Download for Mac</b></a>
+  <br>
+  <sub>Version 1.5.0 &nbsp;·&nbsp; macOS 12 or later &nbsp;·&nbsp; Apple silicon and Intel</sub>
+</p>
 
-## More than a timer.
+<br>
 
-Your tomato studies alongside you, takes a break when you do, and celebrates when you finish. Interact with it to discover a collection of playful pixel-art scenes.
+<p align="center">
+  <img src="assets/touch-bar.png" width="768" alt="TomatoBar in the Touch Bar: the tomato studies at its desk next to the focus timer, with pause, reset and break buttons.">
+</p>
 
-<table>
-  <tr>
-    <td width="33%" valign="top"><img src="assets/tomatobar-dj.jpg" alt="DJ scene" width="100%" /><strong>Take a break.</strong><p>A tiny DJ session.</p></td>
-    <td width="33%" valign="top"><img src="assets/tomatobar-tennis.jpg" alt="Tomato versus lemon tennis scene" width="100%" /><strong>Play a little.</strong><p>A friendly tennis rivalry.</p></td>
-    <td width="33%" valign="top"><img src="assets/tomatobar-celebration.jpg" alt="Completion celebration scene" width="100%" /><strong>Celebrate.</strong><p>Every finished session counts.</p></td>
-  </tr>
-</table>
+<br>
 
-<sub>Product visuals and animation preview are taken from the launch film; they are illustrative, not live macOS screenshots.</sub>
+A Pomodoro timer for the Mac: 25 minutes of focus, a 5-minute break, and a small pixel-art tomato that keeps you company. It studies while you focus, takes breaks with you and celebrates when you finish.
 
-## Built for your rhythm
+<p align="center">
+  <img src="assets/study.gif" width="132" height="90" alt="The tomato at its desk under a lamp, reading, writing and typing on a laptop.">
+  &nbsp;
+  <img src="assets/dj.gif" width="132" height="90" alt="The tomato in headphones, playing a DJ set on two turntables.">
+  &nbsp;
+  <img src="assets/celebration.gif" width="132" height="90" alt="The tomato jumping for joy as two tomato friends run in to hug it.">
+</p>
 
-- Adjustable focus and break durations, starting at 25 and 5 minutes.
-- Interactive animations, smooth transitions and a special focus-completion celebration.
-- Menu bar controls and two display modes sharing one timer.
-- Silent, offline operation with no additional runtime packages.
-- Native Objective-C, AppKit and Core Graphics implementation, developed with AI assistance.
+<p align="center">
+  <img src="assets/tennis.gif" width="584" alt="The tomato plays tennis against a lemon across the bar and wins.">
+</p>
 
-## Installation
+<br>
 
-1. Download **TomatoBar.dmg** from [GitHub Releases](https://github.com/onurdmrts/TomatoBar/releases).
-2. Open the disk image and drag TomatoBar into Applications.
-3. Launch TomatoBar and choose your display mode from its menu bar icon.
+#### Touch Bar or Screen Mode
 
-**Compatibility:** Touch Bar mode requires a Mac with a Touch Bar. Screen Mode is designed for Macs without one as well. Touch Bar integration uses private macOS APIs and may vary by macOS version. This initial release is not notarized by Apple and may trigger a Gatekeeper warning. Cross-device compatibility has not been fully tested.
+<p align="center">
+  <img src="assets/screen-mode.png" width="684" alt="TomatoBar in Screen Mode: a dark floating panel where the tomato plays a DJ set next to the timer.">
+</p>
 
-## Feedback
+On a MacBook Pro with a Touch Bar, it lives in the Touch Bar. On any other Mac, it floats in a small panel on your screen. Both share one timer.
 
-Found a bug or have an idea for a new animation? [Open an issue](https://github.com/onurdmrts/TomatoBar/issues).
+<br>
 
----
+#### Install
 
-<div align="center">
-  <strong>Designed with character.</strong><br />
-  <sub>Made by Onur Demirtaş · 2026</sub>
-</div>
+Download the DMG, drag TomatoBar into Applications and open it. A tomato appears in the menu bar with all the controls.
+
+TomatoBar isn't notarized by Apple yet, so macOS blocks it the first time. To allow it, click **Open Anyway** in System Settings › Privacy & Security.
+
+<br>
+
+#### Notes
+
+- Objective-C, AppKit and Core Graphics in a single file, [`main.m`](src/source/main.m). No dependencies, no network access, no sound.
+- Touch Bar mode uses private macOS APIs, so a future macOS update could break it. Screen Mode doesn't use them.
+- The animations above are rendered straight from the app's drawing code. Only the text is left out.
+- Developed with AI assistance.
+
+<br>
+
+<p align="center"><sub>Made by Onur Demirtaş.</sub></p>
