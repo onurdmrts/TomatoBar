@@ -2,7 +2,7 @@
   <img src="assets/icon.png" width="99" height="99" alt="TomatoBar icon: a pixel-art tomato on a dark rounded square">
 </p>
 
-<h3 align="center">TomatoBar</h3>
+<h3 align="center"># TomatoBar - Touch Bar Pomodoro for macOS</h3>
 
 <p align="center">A little company while you work.</p>
 
