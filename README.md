@@ -20,7 +20,9 @@
 
 <br>
 
-A Pomodoro timer for the Mac: 25 minutes of focus, a 5-minute break, and a small pixel-art tomato that keeps you company. It studies while you focus, takes breaks with you and celebrates when you finish.
+I wanted a Pomodoro timer that felt less like a countdown and more like someone working next to me. So I made a little tomato.
+
+While you focus, it sits at its desk and studies with you. When the break starts, it does what we all do: scrolls through Reels, plays a video game, puts on a movie with popcorn or makes a coffee. Sometimes it plays a DJ set. When you finish a session, its friends show up to celebrate.
 
 <p align="center">
   <img src="assets/study.gif" width="132" height="90" alt="The tomato at its desk under a lamp, reading, writing and typing on a laptop.">
@@ -29,6 +31,8 @@ A Pomodoro timer for the Mac: 25 minutes of focus, a 5-minute break, and a small
   &nbsp;
   <img src="assets/celebration.gif" width="132" height="90" alt="The tomato jumping for joy as two tomato friends run in to hug it.">
 </p>
+
+Tap it and it finds something else to do. It plays football, shoots some hoops or challenges a lemon to tennis. The tomato always wins.
 
 <p align="center">
   <img src="assets/tennis.gif" width="584" alt="The tomato plays tennis against a lemon across the bar and wins.">
@@ -42,24 +46,23 @@ A Pomodoro timer for the Mac: 25 minutes of focus, a 5-minute break, and a small
   <img src="assets/screen-mode.png" width="684" alt="TomatoBar in Screen Mode: a dark floating panel where the tomato plays a DJ set next to the timer.">
 </p>
 
-On a MacBook Pro with a Touch Bar, it lives in the Touch Bar. On any other Mac, it floats in a small panel on your screen. Both share one timer.
+I made it for the Touch Bar first. It's always right there under your fingers, and most of the time it does nothing. Later I added Screen Mode, so the tomato can live in a small floating panel on any Mac. Both share the same timer.
 
 <br>
 
 #### Install
 
-Download the DMG, drag TomatoBar into Applications and open it. A tomato appears in the menu bar with all the controls.
+Download the DMG, drag TomatoBar into Applications and open it. You'll find a little tomato in your menu bar.
 
-TomatoBar isn't notarized by Apple yet, so macOS blocks it the first time. To allow it, click **Open Anyway** in System Settings › Privacy & Security.
+I haven't notarized it with Apple yet, so macOS will block it the first time. Go to System Settings › Privacy & Security and click **Open Anyway**.
 
 <br>
 
 #### Notes
 
-- Objective-C, AppKit and Core Graphics in a single file, [`main.m`](src/source/main.m). No dependencies, no network access, no sound.
-- Touch Bar mode uses private macOS APIs, so a future macOS update could break it. Screen Mode doesn't use them.
-- The animations above are rendered straight from the app's drawing code. Only the text is left out.
-- Developed with AI assistance.
+It's a single Objective-C file of about 2,800 lines, [`main.m`](src/source/main.m), and every animation is drawn in code. The ones on this page come straight from it. No dependencies, no internet, no sound.
+
+Touch Bar mode uses private macOS APIs, so a future update might break it. Screen Mode doesn't need them.
 
 <br>
 
