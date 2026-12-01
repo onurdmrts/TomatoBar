@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="tomatobar-hero.png" alt="TomatoBar — Focus, with character." width="100%" />
+  <img src="assets/tomatobar-hero.png" alt="TomatoBar — Focus, with character." width="100%" />
   <br /><br />
   <p>A little more life in your focus time.</p>
   <p>A native macOS Pomodoro timer with an interactive pixel-art companion.<br />Made for the Touch Bar. At home on your desktop.</p>
@@ -9,9 +9,9 @@
     <img src="https://img.shields.io/badge/release-1.5.0-E35D50?style=flat-square" alt="Version 1.5.0" />
   </p>
   <p><a href="https://github.com/onurdmrts/TomatoBar/releases"><img src="https://img.shields.io/badge/Download_for_macOS-E35D50?style=for-the-badge&logo=apple&logoColor=white" alt="Download for macOS" /></a></p>
-  <p><a href="TomatoBar_Launch_Film.mp4">Watch the launch film</a> · <a href="#installation">Installation</a></p>
+  <p><a href="assets/TomatoBar_Launch_Film.mp4">Watch the launch film</a> · <a href="#installation">Installation</a></p>
   <br />
-  <img src="tomatobar-preview.gif" alt="Animated preview of the TomatoBar focus timer" width="94%" />
+  <img src="assets/tomatobar-preview.gif" alt="Animated preview of the TomatoBar focus timer" width="94%" />
   <p><sub>25 minutes of focus. A companion by your side.</sub></p>
 </div>
 
@@ -21,8 +21,8 @@ Same timer. Same tomato. Your choice.
 
 <table>
   <tr>
-    <td width="50%" valign="top"><img src="tomatobar-touchbar.jpg" alt="Touch Bar product illustration" width="100%" /><h3>Touch Bar</h3><p>A tiny companion right beneath your fingertips.</p></td>
-    <td width="50%" valign="top"><img src="tomatobar-desktop.jpg" alt="Desktop panel product illustration" width="100%" /><h3>Screen Mode</h3><p>A floating panel for Macs with or without a Touch Bar.</p></td>
+    <td width="50%" valign="top"><img src="assets/tomatobar-touchbar.jpg" alt="Touch Bar product illustration" width="100%" /><h3>Touch Bar</h3><p>A tiny companion right beneath your fingertips.</p></td>
+    <td width="50%" valign="top"><img src="assets/tomatobar-desktop.jpg" alt="Desktop panel product illustration" width="100%" /><h3>Screen Mode</h3><p>A floating panel for Macs with or without a Touch Bar.</p></td>
   </tr>
 </table>
 
@@ -32,9 +32,9 @@ Your tomato studies alongside you, takes a break when you do, and celebrates whe
 
 <table>
   <tr>
-    <td width="33%" valign="top"><img src="tomatobar-dj.jpg" alt="DJ scene" width="100%" /><strong>Take a break.</strong><p>A tiny DJ session.</p></td>
-    <td width="33%" valign="top"><img src="tomatobar-tennis.jpg" alt="Tomato versus lemon tennis scene" width="100%" /><strong>Play a little.</strong><p>A friendly tennis rivalry.</p></td>
-    <td width="33%" valign="top"><img src="tomatobar-celebration.jpg" alt="Completion celebration scene" width="100%" /><strong>Celebrate.</strong><p>Every finished session counts.</p></td>
+    <td width="33%" valign="top"><img src="assets/tomatobar-dj.jpg" alt="DJ scene" width="100%" /><strong>Take a break.</strong><p>A tiny DJ session.</p></td>
+    <td width="33%" valign="top"><img src="assets/tomatobar-tennis.jpg" alt="Tomato versus lemon tennis scene" width="100%" /><strong>Play a little.</strong><p>A friendly tennis rivalry.</p></td>
+    <td width="33%" valign="top"><img src="assets/tomatobar-celebration.jpg" alt="Completion celebration scene" width="100%" /><strong>Celebrate.</strong><p>Every finished session counts.</p></td>
   </tr>
 </table>
 
